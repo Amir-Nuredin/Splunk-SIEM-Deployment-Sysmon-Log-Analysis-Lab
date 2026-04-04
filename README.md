@@ -1,4 +1,4 @@
-# Splunk-SIEM-Deployment-Sysmon-Log-Analysis-Lab
+# Splunk SIEM Deployment Sysmon Log Analysis Lab
 
 ## Objective
 
